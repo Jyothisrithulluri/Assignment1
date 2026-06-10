@@ -1,0 +1,45 @@
+Customer : Neelapu
+Movie : Pushpa 2
+Theater : PVR
+Show : 6:00 PM
+Tickets : 3
+Amount : 750
+Remaining Balance : 4250
+Date : 09-06-2026
+
+Customer : Kiran
+Movie : OG
+Theater : PVR
+Show : 6:00 PM
+Tickets : 4
+Amount : 800
+Remaining Balance : 700
+Date : 09-06-2026
+
+Customer : Neelapu
+Movie : Pushpa 2
+Theater : INOX
+Show : 10:00 AM
+Tickets : 3
+Amount : 750
+Remaining Balance : 4250
+Date : 09-06-2026
+
+Customer : Ravi
+Movie : OG
+Theater : PVR
+Show : 2:00 PM
+Tickets : 3
+Amount : 600
+Remaining Balance : 2400
+Date : 09-06-2026
+
+Customer : Kiran
+Movie : OG
+Theater : PVR
+Show : 6:00 PM
+Tickets : 5
+Amount : 1000
+Remaining Balance : 500
+Date : 10-06-2026
+

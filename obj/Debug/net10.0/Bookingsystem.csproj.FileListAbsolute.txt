@@ -1,0 +1,14 @@
+D:\Bookingsystem\obj\Debug\net10.0\Bookingsystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Bookingsystem\obj\Debug\net10.0\Bookingsystem.AssemblyInfoInputs.cache
+D:\Bookingsystem\obj\Debug\net10.0\Bookingsystem.AssemblyInfo.cs
+D:\Bookingsystem\obj\Debug\net10.0\Bookingsystem.csproj.CoreCompileInputs.cache
+D:\Bookingsystem\bin\Debug\net10.0\Bookingsystem.exe
+D:\Bookingsystem\bin\Debug\net10.0\Bookingsystem.deps.json
+D:\Bookingsystem\bin\Debug\net10.0\Bookingsystem.runtimeconfig.json
+D:\Bookingsystem\bin\Debug\net10.0\Bookingsystem.dll
+D:\Bookingsystem\bin\Debug\net10.0\Bookingsystem.pdb
+D:\Bookingsystem\obj\Debug\net10.0\Bookingsystem.dll
+D:\Bookingsystem\obj\Debug\net10.0\refint\Bookingsystem.dll
+D:\Bookingsystem\obj\Debug\net10.0\Bookingsystem.pdb
+D:\Bookingsystem\obj\Debug\net10.0\Bookingsystem.genruntimeconfig.cache
+D:\Bookingsystem\obj\Debug\net10.0\ref\Bookingsystem.dll
